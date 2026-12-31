@@ -2,5 +2,5 @@ public class Employee2
 {
     int id;
     String name;
-    Double Salary;
+    Double income;
 }
